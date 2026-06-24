@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8" />
+<title>Snake Game</title>
+<link rel="stylesheet" href="style.css" type="text/css">
+</head>
+<body>
+
+  <h1>🎮 Neon Snake Quest 🎮</h1>
+  <div class="game-container">
+    <div class="game-area">
+      <canvas id="gameCanvas" width="600" height="450"></canvas>
+      <div class="game-info">
+        <div id="score">Failures: 0</div>
+        <div id="coins">Credits: 0</div>
+      </div>
+    </div>
+    <div id="shop">
+      <h2>⚡ Shop ⚡</h2>
+      <div class="powerup" id="invincible-powerup">
+        <p>🛡️</p>
+        <p>Force Field</p>
+        <p>Cost: 5 Credits</p>
+        <button onclick="buyPowerup('invincible')">Acquire</button>
+      </div>
+      <div class="powerup" id="redsnake-powerup">
+        <p>⚙️</p>
+        <p>Crimson Upgrade</p>
+        <p>Cost: 10 Credits</p>
+        <button onclick="buyPowerup('redsnake')">Acquire</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="text/javascript" src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,194 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+  justify-content: center;
+}
+
+body {
+  background: linear-gradient(135deg, #1a0033 0%, #330066 50%, #660099 100%);
+  background-size: cover;
+  background-position: center center;
+  background-attachment: fixed;
+  background-color: #1a0033;
+  color: #ff00ff;
+  font-family: 'Fira Code', monospace;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  padding: 15px;
+  overflow-x: hidden;
+}
+
+/* Terminal-style heading */
+h1 {
+  font-size: 24px;
+  color: #ff00ff;
+  background-color: #0d0015;
+  padding: 8px 16px;
+  border: 2px solid #ff00ff;
+  border-radius: 6px;
+  box-shadow: 0 0 15px #ff00ff, 0 0 30px #ff1493;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* Code editor-style canvas */
+canvas {
+  background-color: #0d0015;
+  border: 3px solid #ff00ff;
+  box-shadow: 0 0 12px #ff00ff, inset 0 0 8px #ff1493;
+  border-radius: 6px;
+  display: block;
+}
+
+.game-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.game-container {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Score styled like a terminal output */
+#score {
+  font-size: 14px;
+  color: #00ffff;
+  background-color: #0d0015;
+  padding: 6px 12px;
+  border: 2px solid #00ffff;
+  border-radius: 4px;
+  box-shadow: 0 0 12px #00ffff;
+  font-family: 'Fira Code', monospace;
+  min-width: 120px;
+  text-align: center;
+}
+
+#coins {
+  font-size: 14px;
+  color: #ffff00;
+  background-color: #0d0015;
+  padding: 6px 12px;
+  border: 2px solid #ffff00;
+  border-radius: 4px;
+  box-shadow: 0 0 12px #ffff00;
+  font-family: 'Fira Code', monospace;
+  min-width: 120px;
+  text-align: center;
+}
+
+.game-info {
+  display: flex;
+  gap: 10px;
+}
+
+/* Add to existing CSS */
+#shop {
+  background-color: rgba(13, 0, 21, 0.8);
+  border: 2px solid #ff1493;
+  border-radius: 6px;
+  padding: 15px;
+  width: 220px;
+  text-align: center;
+  box-shadow: 0 0 25px rgba(255, 0, 255, 0.4);
+}
+
+#shop h2 {
+  color: #ffff00;
+  margin-bottom: 12px;
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.powerup {
+  display: block;
+  background: linear-gradient(135deg, #330066 0%, #660099 100%);
+  border: 2px solid #ff1493;
+  border-radius: 6px;
+  padding: 10px;
+  margin: 0 0 10px 0;
+  width: 100%;
+  box-sizing: border-box;
+  box-shadow: 0 0 12px rgba(255, 20, 147, 0.5);
+  transition: all 0.3s ease;
+}
+
+.powerup:hover {
+  box-shadow: 0 0 20px rgba(255, 20, 147, 0.8);
+  transform: scale(1.03);
+  border-color: #00ffff;
+}
+
+.powerup p {
+  color: #00ffff;
+  margin: 3px 0;
+  font-size: 12px;
+}
+
+.powerup p:first-child {
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+
+.powerup img {
+  width: 40px;
+  height: 40px;
+}
+
+.powerup button {
+  background: linear-gradient(135deg, #ff00ff 0%, #ff1493 100%);
+  color: #000;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 3px;
+  cursor: pointer;
+  font-family: 'Fira Code', monospace;
+  margin-top: 6px;
+  font-weight: bold;
+  font-size: 12px;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.powerup button:hover {
+  box-shadow: 0 0 8px rgba(255, 0, 255, 0.8);
+  transform: scale(1.05);
+}
+
+.powerup button:hover {
+  background-color: #00ff88;
+}
+
+#coins {
+  margin-top: 10px;
+  font-size: 16px;
+  color: #ffd700;
+  background-color: #111;
+  padding: 8px 16px;
+  border: 1px solid #ffd700;
+  border-radius: 4px;
+  box-shadow: 0 0 8px #ffd700;
+  font-family: 'Fira Code', monospace;
+}
+
+@media screen and (max-width: 600px) {
+  canvas {
+    width: vw;
+    height: 90vw;
+  }
+}
+
